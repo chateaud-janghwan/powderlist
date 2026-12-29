@@ -7,10 +7,10 @@
 <style>
   /* ===== Toss Securities design system ===== */
   :root{
-    --toss-blue:#3182F6; --toss-blue-dark:#1B64DA; --toss-blue-soft:#E8F3FF;
+    --toss-blue:#3182F6;--toss-blue-fill:#2270E8; --toss-blue-dark:#1B64DA; --toss-blue-soft:#E8F3FF;
     --ink:#191F28;            /* grey900 */
-    --grey700:#333D4B; --grey600:#4E5968; --grey500:#6B7684;
-    --grey400:#8B95A1; --grey300:#B0B8C1; --grey200:#D1D6DB;
+    --grey700:#333D4B; --grey600:#4E5968; --grey500:#56616F;
+    --grey400:#5F6B7A; --grey300:#B0B8C1; --grey200:#D1D6DB;
     --grey100:#E5E8EB; --grey50:#F2F4F6; --bg:#F2F4F6;
     --red:#F04452;
     --radius:20px;
@@ -50,7 +50,7 @@
   #drop .big{font-size:19px;font-weight:800;margin:0;color:var(--ink);letter-spacing:-0.03em}
   #drop .small{font-size:14px;color:var(--grey400);margin:8px 0 0;font-weight:500;line-height:1.5}
   #drop .pickbtn{
-    margin-top:22px;background:var(--toss-blue);color:#fff;font-weight:700;font-size:15px;
+    margin-top:22px;background:var(--toss-blue-fill);color:#fff;font-weight:700;font-size:15px;
     padding:13px 26px;border-radius:14px;transition:background .15s ease, transform .1s ease;
     letter-spacing:-0.02em;
   }
@@ -74,7 +74,7 @@
   }
   button:hover{background:var(--grey200)}
   button:active{transform:scale(.98)}
-  button.primary{background:var(--toss-blue);color:#fff}
+  button.primary{background:var(--toss-blue-fill);color:#fff}
   button.primary:hover{background:var(--toss-blue-dark)}
   .stat{color:var(--grey500);font-size:14px;font-weight:600;margin-left:auto}
   .err{display:none;background:#FEECEC;color:#C0303B;border:1px solid #FAD2D5;
